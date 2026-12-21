@@ -40,3 +40,7 @@ out/
 .env
 application-local.yml
 application-local.properties
+
+# OS generated files
+.DS_Store
+Thumbs.db
